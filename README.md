@@ -1,10 +1,10 @@
 Markdown# TomatoVision AI (v0.2.0)
 Chatbot Dr. Lycopersicon AI Tim PengembangProgram Studi S1 Ilmu Komputer — Universitas Bina Bangsa Getsempena 
-Hasdan Fauji
-Muhammad Subhan
-Taufik Rahman 
-Vira Adelia
-Iman Zandra
+1.Hasdan Fauji, 
+2.Muhammad Subhan, 
+3.Taufik Rahman,  
+4.Vira Adelia, 
+5.Iman Zandra.
 
 **TomatoVision AI** adalah aplikasi web berbasis *Computer Vision* dan *Semantic Vector Search* untuk mendeteksi tingkat kematangan buah tomat secara otomatis (Mode Gambar & Mode Kamera Live) yang terintegrasi langsung dengan asisten agronomi lokal **Dr. Lycopersicon AI**.
 
