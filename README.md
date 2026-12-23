@@ -1,4 +1,3 @@
-﻿# sistem-pendeteksi-berbasis-chet-bot-AI-kelompok-7
 # TomatoVision AI (v0.2.0)
 
 **TomatoVision AI** adalah aplikasi web berbasis *Computer Vision* dan *Semantic Vector Search* untuk mendeteksi tingkat kematangan buah tomat secara otomatis (Mode Gambar & Mode Kamera Live) yang terintegrasi langsung dengan asisten agronomi lokal **Dr. Lycopersicon AI**.
